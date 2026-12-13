@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: default
 title: "Does Math Win Runs: Exploring the Card Economics of Slay the Spire 2"
 permalink: /sts2-balance/
 ---
