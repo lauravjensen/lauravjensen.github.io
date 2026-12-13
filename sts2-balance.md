@@ -36,9 +36,7 @@ Before looking at the numbers, I hypothesized that Ironclad (the classic fighter
 
 What I really found was that Regent and Necrobinder had the highest raw damage efficiency. Regent averages 8.52 DPE and Necrobinder averages 7.82 DPE, beating out Ironclad with 7.64 DPE. Ironclad's reputation for huge damage doesn't come from base card numbers. Instead, it comes from his ability to readily gain Strength, a buff that increases attack damage. Interestingly, Ironclad actually performs the best in block efficiency, with a BPE of 6.69, and Silent performs the worst with 5.35 BPE. This poor performance is likely because she, as a foil to the Ironclad, relies on scaling Dexterity, a buff that increases block gained from cards.
 
-For zero-cost cards, Silent appears to be the leader with an average of 16.29 damage across her zero-cost cards, while Defect does the worst at 3.33 damage. Digging deeper, Silent's average is skewed by a zero-cost rare card with a very difficult play condition (Grand Finale, 60 damage to all enemies), whereas Defect's zero-cost attacks (such as Claw) rely on scaling in-combat, where they can become very strong. Below is an interactive plot where you can explore these relationships.
-
-<iframe src="/assets/plots/reg_interactive.html" width="100%" height="820" style="border: none;"></iframe>
+For zero-cost cards, Silent appears to be the leader with an average of 16.29 damage across her zero-cost cards, while Defect does the worst at 3.33 damage. Digging deeper, Silent's average is skewed by a zero-cost rare card with a very difficult play condition (Grand Finale, 60 damage to all enemies), whereas Defect's zero-cost attacks (such as Claw) rely on scaling in-combat, where they can become very strong.
 
 ---
 
@@ -52,13 +50,9 @@ To isolate the exact "exchange rate" of energy while controlling for character, 
 
 ![Linear Regression Feature Impacts](/assets/images/q2_feature_impacts.png)
 
-On average, +1 Energy adds +3.50 base damage, while secondary effects mathematically make the damage of the card worse. Cards that Exhaust (can only be played once per fight) lose -1.91 damage, and cards that apply debuffs lose -0.66 damage. The model's modest R² of 0.254 shows that *Slay the Spire 2* does not follow a strict linear formula when it comes to card efficiency.
+On average, +1 Energy adds +3.50 base damage, while secondary effects mathematically make the damage of the card worse. Cards that Exhaust (can only be played once per fight) lose -1.91 damage, and cards that apply debuffs lose -0.66 damage. The model's modest R² of 0.254 shows that *Slay the Spire 2* does not follow a strict linear formula when it comes to card efficiency. Below is an interactive plot where you can explore these relationships.
 
-Here's interactive plots that will showcase these relationships.
-
-<iframe src="/assets/plots/dpe_interactive.html" width="100%" height="820" style="border: none;"></iframe>
-
-<iframe src="/assets/plots/bpe_interactive.html" width="100%" height="820" style="border: none;"></iframe>
+<iframe src="/assets/plots/reg_interactive.html" width="100%" height="820" style="border: none;"></iframe>
 
 ---
 
@@ -71,6 +65,12 @@ To synthesize all of this information together, this was the question I wanted t
 When I correlated card efficiency with community win rates across millions of runs, the result was that Damage per Energy has a statistically significant negative correlation with winning runs (r = -0.223, p = 0.0189). (Block efficiency showed a slight positive slope at r = +0.130, but was not statistically significant at p = 0.3824.)
 
 Looking at the cards in the extremes explains why raw stats fail in the late game. Powers have a much higher win rate overall due to their permanent buffs. Cards with high raw stats tend to have penalties. On the flip side of this, many cards that look weak initially can become very powerful long term when properly scaled.
+
+Here's interactive plots that will showcase these relationships.
+
+<iframe src="/assets/plots/dpe_interactive.html" width="100%" height="820" style="border: none;"></iframe>
+
+<iframe src="/assets/plots/bpe_interactive.html" width="100%" height="820" style="border: none;"></iframe>
 
 ---
 
