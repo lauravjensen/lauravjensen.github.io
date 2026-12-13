@@ -1,3 +1,6 @@
 title: Laura Jensen
 show_downloads: true
 theme: jekyll-theme-minimal
+header_pages:
+  - README.md
+  - sts2-balance.md
