@@ -4,6 +4,8 @@ title: "Does Math Win Runs: Exploring the Card Economics of Slay the Spire 2"
 permalink: /sts2-balance/
 ---
 
+[← Back to Home](/)
+
 *By Laura Jensen | December 14, 2026*
 
 In video games—and especially in roguelike deckbuilders like ***Slay the Spire 2***—players constantly make split-second math decisions. When offered a choice between a card that deals 15 damage for 1 energy and a card that deals 5 damage while drawing another card, which one actually helps you beat the final boss?
