@@ -8,12 +8,3 @@ My general topic is about the card balance and efficiency in the video game Slay
 
 ### Projects
 * **[Does Math Win Runs?: Exploring the Card Economics of Slay the Spire 2](/sts2-balance/)** — An exploratory and statistical analysis of 398 cards and community run telemetry in *Slay the Spire 2*.
-
-
-### Alaska Airlines Destination Delays
-<iframe>
-  src="Alaska_destinations_delays.html"
-  width="100%"
-  height="600"
-  style="border: none;>
-</iframe>
