@@ -24,7 +24,7 @@ During combat, you have a limited pool of Energy (typically 3 points per turn) t
 
 ### How Did I Create My Dataset?
 
-To compare theoretical card math against real player performance, I combined two datasets from the [Spire Codex API](https://spire-codex.com) (Patch `v0.111.1`). These were the static card definitions, which contained every cards cost, base damage/block, and specific keywords, and card scores, which effectively showed me which cards won more runs and how good they were comparatively. To ensure a fair comparison of pure Energy efficiency, I filtered out non-playable status cards, multiplayer-only cards, variable X-cost cards, and Regent's Star-cost cards (which require a secondary resource). I also accounted for multi-hit attacks (like a card that hits 3 times for 6 damage = 18 total damage) before calculating two core efficiency metrics, which were Damage per Energy (DPE) and Block per Energy (BPE).
+To compare theoretical card math against real player performance, I combined two datasets from the [Spire Codex API](https://spire-codex.com) (Patch `v0.111.1`). These were the static card definitions, which contained every card's cost, base damage/block, and specific keywords, and card scores, which effectively showed me which cards won more runs and how good they were comparatively. To ensure a fair comparison of pure Energy efficiency, I filtered out non-playable status cards, multiplayer-only cards, variable X-cost cards, and Regent's Star-cost cards (which require a secondary resource). I also accounted for multi-hit attacks (like a card that hits 3 times for 6 damage = 18 total damage) before calculating two core efficiency metrics, which were Damage per Energy (DPE) and Block per Energy (BPE).
 
 ---
 
@@ -66,7 +66,7 @@ When I correlated card efficiency with community win rates across millions of ru
 
 Looking at the cards in the extremes explains why raw stats fail in the late game. Powers have a much higher win rate overall due to their permanent buffs. Cards with high raw stats tend to have penalties. On the flip side of this, many cards that look weak initially can become very powerful long term when properly scaled.
 
-Here's interactive plots that will showcase these relationships.
+Here are interactive plots that will showcase these relationships.
 
 <iframe src="/assets/plots/dpe_interactive.html" width="100%" height="820" style="border: none;"></iframe>
 
