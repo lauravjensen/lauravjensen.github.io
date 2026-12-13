@@ -10,8 +10,6 @@ permalink: /sts2-balance/
 
 By Laura Jensen | December 14, 2026
 
-In video games—and especially in roguelike deckbuilders like ***Slay the Spire 2***—players constantly make split-second math decisions. When offered a choice between a card that deals 15 damage for 1 energy and a card that deals 5 damage while drawing another card, which one actually helps you beat the final boss?
-
 When playing a strategy game, you consistently have to make decisions that are often rooted in math, especially in roguelike deckbuilders like *Slay the Spire 2*. When offered a choice between a card that deals 15 damage for 1 energy and a card that deals 5 damage while drawing another card, which one actually helps you win in the long run? Using community data from over a million player-submitted runs on [Spire Codex](https://spire-codex.com), I analyzed 398 playable cards across five distinct characters to see how the game prioritizes its key resources and whether the most mathematically efficient cards actually win more games.
 
 ---
@@ -72,4 +70,4 @@ Looking at the cards in the extremes explains why raw stats fail in the late gam
 
 *Slay the Spire* isn't just about raw output. It's about synergies and strategic buffs and debuffs. A lot of upsides and downsides are added to cards in addition to their raw output to increase their value and generally make the game more interesting. If you're looking to beat the game, think about how your cards interact with each other rather than going for the raw damage.
 
-* **Full Code & Data:** View the complete Python analysis, raw JSON snapshots, and interactive hover-preview plots in my [GitHub Repository](https://github.com) or open the [Google Colab Notebook](https://colab.research.google.com/drive/1U9eImmSJ-If0Y0TF5M72-ZF6Bv-w2TCI?usp=sharing)
+* **Full Code & Data:** View the complete Python analysis, raw JSON snapshots, and interactive hover-preview plots in my [GitHub Repository](https://github.com/lauravjensen/sts2-analysis) or open the [Google Colab Notebook](https://colab.research.google.com/drive/1U9eImmSJ-If0Y0TF5M72-ZF6Bv-w2TCI?usp=sharing)
