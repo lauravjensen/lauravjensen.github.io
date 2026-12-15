@@ -1,17 +1,20 @@
 # Center for Innovation: Designing an Accessible Campus Makerspace
 
-Laura Jensen - HCD 101
+### Laura Jensen - HCD 101
+
+-----
 
 My team and I spent this Fall 2026 semester designing an accessible art studio on Whitman College campus in accordance with Human-Centered Design principles. Our goal was to make a space that anyone on campus, regardless of major, could access and enjoy.
 
-My Team: Laura Jensen, Djenabou Diallo, Hana Nandawula-Bunnya, Tsogtoo Batbaatar
+### My Team: 
+- Laura Jensen, Djenabou Diallo, Hana Nandawula-Bunnya, Tsogtoo Batbaatar
 
-My Roles:
+### My Roles:
 - User Researcher: conducted interviews, connected with end users
 - Visual Print Designer: prototyped and created posters for an intentional space
 - Prototyper: created elements of our finished product using clay and cardboard
 
-Tools/skills involved:
+### Tools/skills involved:
 - Canva
 - Physical Modeling
 - Clay, cardboard, paint
@@ -34,7 +37,7 @@ Pooling all the information from these interviews together, we uncovered two maj
 
 We realized that a scheduled program was both unfeasible for our scope and also counterproductive to our goal. Instead of a curriculum, students need an accessible space. Narrowing our scope to purely studio art and synthesizing our research, we came up with a grounded How Might We question:
 
-> *"How might we design an art outreach program connecting students, professors, and the community, in order to give students from every major an accessible way, and an accessible place, to explore art and stay engaged with it?" 
+> *"How might we design an art outreach program connecting students, professors, and the community, in order to give students from every major an accessible way, and an accessible place, to explore art and stay engaged with it?"*
 
 ## Overcoming Design Paralysis
 
