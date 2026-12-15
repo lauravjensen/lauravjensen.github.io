@@ -1,4 +1,4 @@
-# Data Science
+# Laura Jensen: Data Scientist
 
 ### Education
 Whitman College Class of 2028
