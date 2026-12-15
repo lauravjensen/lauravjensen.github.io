@@ -86,6 +86,7 @@ Once we committed to a physical space, we started work on our prototype. This in
 3) Ideally, the space would be somewhere close-by and sustainable
 - Some examples of walkable locations included North Hall, Flat Iron Building, Makerspace interest house
 
+
 ![A pencil sketch of what we wanted our 3D model to look like](assets/images/makerspace/HCDpresentation(1).png)
 
 We made our product primarily out of clay and cardboard, with some inclusions of foam core and fabric.
@@ -115,6 +116,7 @@ During Thanksgiving break, I designed the makerspace’s primary welcome poster 
 ## Our Final Product
 
 Below are images of what our final product ended up looking like. We got to include many of the elements we prototyped, though in the end we cut a table due to space limitations. All elements individually made their way into our final design, and some were elevated.
+
 
 ![Overhead view of the finished product. It is similar to the prototype](assets/images/makerspace/HCDpresentation(4).png)
 
