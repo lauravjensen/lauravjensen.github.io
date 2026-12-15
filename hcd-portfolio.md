@@ -1,6 +1,8 @@
 # Center for Innovation: Designing an Accessible Campus Makerspace
 
-My name is Laura Jensen. My team and I spent this Fall 2026 semester designing an accessible art studio on Whitman College campus in accordance with Human-Centered Design principles. Our goal was to make a space that anyone on campus, regardless of major, could access and enjoy.
+Laura Jensen - HCD 101
+
+My team and I spent this Fall 2026 semester designing an accessible art studio on Whitman College campus in accordance with Human-Centered Design principles. Our goal was to make a space that anyone on campus, regardless of major, could access and enjoy.
 
 My Team: Laura Jensen, Djenabou Diallo, Hana Nandawula-Bunnya, Tsogtoo Batbaatar
 
