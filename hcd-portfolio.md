@@ -45,8 +45,8 @@ Our team interviewed five stakeholders across campus to understand both the stud
 
 I personally led interviews with Jay and Vicky to see how campus art spaces felt from both inside and outside the classrooms. While Jay noted that art majors enjoy wide creative freedom (with the ability to pursue thesis work in mediums they hadn’t formally studied), Vicky shared that non-majors often feel overwhelmed by formal courses, intimidated by perceived skill gaps, and disconnected due to poorly advertised events.
 
-![A shot of a journal on a table. The journal is open](assets/images/makerspace/interview.jpg)
-*A shot taken after my interview with Jay*
+![An open journal with notes covering both visible pages. They are notes from an interview.](assets/images/makerspace/intervieww.jpg)
+*An excerpt of my notes from my interview with Jay.*
 
 ## Define (narrowing)
 
@@ -120,7 +120,7 @@ I also spearheaded our user testing phase. I had two friends come in, both non-a
 
 ### Our Final Product
 
-After testing, we cut the fourth table to make the space easier to navigate. We also left out the knitting cart from our initial sketch to save room. Below are images of what our final product ended up looking like. The final design kept our other key elements, including the sewing station we envisioned, a large cubby area for storage, and even a couch facing some whiteboards for students to doodle on.
+After testing, we cut the fourth table to make the space easier to navigate. We also left out the knitting cart from our initial sketch to save room. The final design kept our other key elements, including the sewing station we envisioned, a large cubby area for storage, and even a couch facing some whiteboards for students to doodle on.
 
 ![Overhead photo of a 3D cardboard and clay makerspace model with three worktables and a sewing station](assets/images/makerspace/HCDpresentation-4.png)
 
@@ -132,4 +132,4 @@ In addition to the welcome poster I created, Djena, another member of my team, c
 
 If we had more time to expand on this idea, our next step would be to come up with a concrete place for the makerspace to be located. If we could solve this issue, we could take it even further and run a quick makerspace trial in an existing location on campus. This way, we could observe real students interact with the physical space and our created signage and proposed flow of operations. Having this insight would give us space to iterate more and solve more complex problems. This would hopefully eventually allow us to pitch a concrete idea to campus administration. If I did this again, I would synthesize interviews after each one instead of waiting until the end. We might have let go of our original idea weeks earlier.
 
-Ultimately, designing the Center for Innovation taught me that human-centered design isn't about building the most elaborate program. Instead, it's about removing the hidden barriers that keep people from showing up in the first place. By listening closely to non-art majors and faculty constraints, our team shifted from a rigid, scheduled curriculum to a welcoming physical space where any student can drop in, learn a tool safely, and create without pressure. Walking away from this project, I'm excited to bring that same habit of questioning initial assumptions and designing around real human schedules into my future work in both design and my career.
+Ultimately, designing the Center for Innovation taught me that human-centered design isn't about building the most elaborate program. Instead, it's about removing the hidden barriers that keep people from showing up in the first place. By listening closely to non-art majors and faculty constraints, our team shifted from a rigid, scheduled curriculum to a welcoming physical space where any student can drop in, learn a tool safely, and create without pressure. Walking away from this project, I'm excited to bring that same habit of questioning initial assumptions and designing around real human schedules into both future design projects and my broader career.
