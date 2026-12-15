@@ -12,7 +12,9 @@ permalink: /hcd-portfolio/
 
 # Center for Innovation: Designing an Accessible Campus Makerspace
 
-Whitman College has a problem. Students want to engage with art, but busy schedules and limited access to resources get in the way. The solution? A center for innovation: a free, drop-in makerspace where students from all walks of life can be artistic in their own way.
+Whitman College has a problem. Students want to engage with art, but busy schedules and limited access to resources get in the way. In Fall 2026, my team designed a solution: a free, drop-in makerspace for students of any major.
+
+![Side view of a 3D cardboard and clay makerspace model with three worktables, a sewing station with four sewing machines, a paper-cutter, and a large cubby area](assets/images/makerspace/HCDpresentation-5.png)
 
 ### The Team: 
 - Laura Jensen, Djenabou Diallo, Hana Nandawula-Bunnya, Tsogtoo Batbaatar
@@ -27,10 +29,6 @@ Whitman College has a problem. Students want to engage with art, but busy schedu
 - Physical Modeling
 - Clay, cardboard, paint
 - Google office tools
-
-![Side view of a 3D cardboard and clay makerspace model with three worktables, a sewing station with four sewing machines, a paper-cutter, and a large cubby area](assets/images/makerspace/HCDpresentation-5.png)
-
-My team and I spent this Fall 2026 semester designing an accessible art studio on the Whitman College campus in accordance with Human-Centered Design principles. Our goal was to make a space that anyone on campus, regardless of major, could access and enjoy.
 
 ![Double Diamond design process shown as two side-by-side red diamonds, with arrows moving left to right. The first diamond widens during Discover and narrows during Define. The second widens during Develop and narrows during Deliver.](assets/images/makerspace/Double_Diamond.png)
 
@@ -56,7 +54,7 @@ Our interviews took longer than expected, so we didn't synthesize them until mid
 
 ### From Program to Place
 
-By mid-November, my team and I were meeting in our HCD classroom, still trying to plan a multi-week art program. Our interviews had taken a long time, and it was only now that we started pooling our findings together. We couldn't agree on weekly themes, work out staffing, or set a schedule. We barely had the ability to schedule our own meetings and our options for hosting were limited. With break approaching and no settled idea, the stress was overwhelming
+By mid-November, my team and I were meeting in our HCD classroom, still trying to plan a multi-week art program. Our interviews had taken a long time, and it was only now that we started pooling our findings together. We couldn't agree on weekly themes, work out staffing, or set a schedule. We barely had the ability to schedule our own meetings and our options for hosting were limited. With break approaching and no settled idea, the stress was overwhelming.
 
 Instead of trying even harder to make this work, I sat down with my team and pushed for us to think differently. What did “access” mean to students? We went around talking about what each person we interviewed wanted out of art, and how they felt about it currently.
 
@@ -81,7 +79,7 @@ Once we committed to a physical space, we started work on our prototype. This in
 1) The space would be accessible in terms of hours and entry
 - Open walk-in access
 - Simple ID check-in
-- Hours usually available for students
+- Open when students are usually free
   
 2) Students would feel like they were among friends
 - Student staff makes users feel more comfortable and provides campus jobs
@@ -132,7 +130,7 @@ In addition to the welcome poster I created, Djena, another member of my team, c
 
 ![The same 3D model as before. Cardboard tables and cubbies are visible. There are three worktables with chairs made of clay, whiteboards, a sewing station, a check in desk, and a couch. A human hand is in frame, holding a paper figure of a person. They are moving the figure around.](assets/images/makerspace/testing.jpg)
 
-I also spearheaded our user testing phase. I had two friends come in, both non-art majors, and simulate walking around our 3D model using a paper figure representing the average person. I then asked them to give their thoughts on our design. They loved the low-commitment drop-in concept, the variety of approachable crafts, and instructional cards. This phase also further exposed some of our worries we weren’t able to fully quell over the semester. There were concerns about the amount of space in the room (both for the materials and the people) and where the space would be located in relation to campus. Unfortunately, we were never able to get feedback from the facilities faculty on campus, otherwise we would have been more equipped to answer these questions.
+I also spearheaded our user testing phase. I had two friends come in, both non-art majors, and simulate walking around our 3D model using a paper figure representing the average person. I then asked them to give their thoughts on our design. They loved the low-commitment drop-in concept, the variety of approachable crafts, and instructional cards. This phase also further exposed some of our worries we weren’t able to fully quell over the semester. There were concerns about the amount of space in the room (both for the materials and the people) and where the space would be located in relation to campus. Unfortunately, we were never able to get feedback from the facilities staff on campus, otherwise we would have been more equipped to answer these questions.
 
 ![User testing capture grid, using the "I like," "I don't like," "Ideas," and "Questions" format. Under "I like," subject wrote "I like the colors in the space and the locations of the large furniture." Under "I don't like," subject wrote "The table layout is clunky and not the easiest to maneuver around." Under "Ideas," subject wrote "Change orientation of tables? Leave some space between tables and check-in desk and cubbies?" Under "Questions," they asked "where would this be located?"](assets/images/makerspace/user_testing.jpg)
 
