@@ -1,8 +1,10 @@
-# Center for Innovation: Designing an Accessible Campus Makerspace
+# Human-Centered Design Portfolio
 
 ### Laura Jensen - HCD 101
 
 -----
+
+# Center for Innovation: Designing an Accessible Campus Makerspace
 
 My team and I spent this Fall 2026 semester designing an accessible art studio on Whitman College campus in accordance with Human-Centered Design principles. Our goal was to make a space that anyone on campus, regardless of major, could access and enjoy.
 
@@ -122,3 +124,5 @@ I also spearheaded our user testing phase. I had my friend come in and simulate 
 ![User testing capture grid, using the "I like," "I don't like," "I wish," and "Questions" format](assets/images/makerspace/user_testing.jpg)
 
 If we had more time to expand on this idea, our next step would be to come up with a concrete place for the makerspace to be located. If we could solve this issue, we could take it even further and run a quick makerspace trial in an existing location on campus. This way, we could observe real students interact with the physical space and our created signage and proposed flow of operations. Having this insight would give us space to iterate more and solve more complex problems. This would hopefully eventually allow us to pitch a concrete idea to campus administration.
+
+Ultimately, designing the Center for Innovation taught me that human-centered design isn't about building the most elaborate program. Instead, it's about removing the hidden barriers that keep people from showing up in the first place. By listening closely to non-art majors and faculty constraints, our team shifted from a rigid, scheduled curriculum to a welcoming physical space where any student can drop in, learn a tool safely, and create without pressure. Walking away from this project, I'm excited to bring that same habit of questioning initial assumptions and designing around real human schedules into my future work in both design and my career.
