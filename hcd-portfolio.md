@@ -1,3 +1,11 @@
+---
+layout: default
+title: "Human-Centered Design Portfolio"
+permalink: /hcd-portfolio/
+---
+
+[← Back to Home](/)
+
 # Human-Centered Design Portfolio
 
 ### Laura Jensen - HCD 101
