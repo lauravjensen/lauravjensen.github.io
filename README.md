@@ -7,4 +7,5 @@ Whitman College Class of 2028
 My general topic is about the card balance and efficiency in the video game Slay the Spire 2, a roguelike deckbuilder. Specifically, I will look into how the main resource in the game (energy cost) translates to numerical output across different characters to answer a variety of questions. 
 
 ### Projects
-* **[Does Math Win Runs?: Exploring the Card Economics of Slay the Spire 2](/sts2-balance/)** — An exploratory and statistical analysis of 398 cards and community run telemetry in *Slay the Spire 2*.
+* **[Does Math Win Runs?: Exploring the Card Economics of Slay the Spire 2](/sts2-balance/)** - An exploratory and statistical analysis of 398 cards and community run telemetry in *Slay the Spire 2*.
+* **[Human Centered Design 101 Portfolio](/hcd-portfolio/)** - A synthesis of my work in HCD 101 at Whitman College
