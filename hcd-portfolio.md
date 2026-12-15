@@ -20,7 +20,11 @@ My team and I spent this Fall 2026 semester designing an accessible art studio o
 - Clay, cardboard, paint
 - Google office tools
 
-[maybe like the design diamond pointing at discover and define?]
+![Project timeline diagram showing five sequential stages: 1. Original Idea, 2. Interviews, 3. Insights, 4. Mock up, and 5. Logistics and Location](assets/images/makerspace/HCDPresentation.png)
+*Our semester roadmap moving from initial curriculum assumptions to user research, prototyping, and campus logistics.*
+
+![The Design Diamond Graphic, starting with "Challenge" to the left of Discovery and Define segments, "Problem Definition" in the middle, followed by Develop and Deliver and ending with "Outcome"](assets/images/makerspace/Design-Diamond2.png)
+*A more generalized design approach*
 
 My team’s design revolves around the central theme of Arts and Culture. When we first started our project, we identified a potential problem surrounding the arts on campus: non-art majors (such as STEM students or student-athletes) have an interest in art, but don’t have the means of participating in artistic events/classes. Initially, we thought we could solve this problem with a multi-week art exploration program, with weekly themed camps covering a multitude of different art fields. This way, students could have a low-stakes method of engaging with art without the pressure that usually accompanies a formal class. But before we dove headlong into that idea, we decided to get the opinions of students and faculty on campus to see what they really thought.
 
@@ -31,7 +35,15 @@ Our team interviewed five stakeholders across campus to understand both the stud
 
 I personally led interviews with Jay and Vicky to see how campus art spaces felt from both inside and outside the classrooms. While Jay noted that art majors enjoy wide creative freedom (with the ability to pursue thesis work in mediums they hadn’t formally studied), Vicky shared that non-majors often feel overwhelmed by formal courses, intimidated by perceived skill gaps, and disconnected due to poorly advertised events.
 
+![A shot of a journal on a table. The journal is open](assets/images/makerspace/interview.jpg)
+*A shot taken after my interview with Jay*
+
+![A selfie taken through the Zoom camera](assets/images/makerspace/interview2.jpg)
+*A selfie taken before my interview with Vicky*
+
 Pooling all the information from these interviews together, we uncovered two major takeaways that persuaded us to move away from our initial idea. For one, scheduling and pressure discourages students from engaging. Jackson shared that student-athletes with busy schedules cannot commit to weekly sessions, and curriculum makes the hobby feel more like work. For another, interviews with faculty showed that art classes face tight budgets, class capacities, and huge waitlists. Additionally, Fouts (the art building on campus) restricts the art facilities to enrolled students with no room for recreational use.
+
+![Text explaining Fouts building policy: “A student must be enrolled in a course, working with faculty on an independent study basis, or employed by the department in some capacity to have access to the facilities. The facilities were designed to accommodate the number of students enrolled in courses. It is not intended or planned to provide for the quantity of space, equipment, staff, maintenance, or material support required for an open access, recreational use space.”](assets/images/makerspace/foutspolicy.png)
 
 ### Our Revised Idea
 
@@ -49,31 +61,64 @@ Instead of trying even harder to make this work, I sat down with my team and pus
 
 From this experience, we learned that trying to stick to an idea you came up with without the proper background prevents progress. By letting go of our original idea, we stopped trying to fit students to art, and instead tried fitting art to students.
 
-[diamond 2]
-
 ## Prototyping our Space
 
 Once we committed to a physical space, we started work on our prototype. This involved some brainstorming what a beginner-friendly studio needed so anyone could feel comfortable being in the space. We decided to structure the space around a few core principles:
 
-The space would be accessible in terms of hours and entry
-Open walk-in access
-Simple ID check-in
-Hours usually available for students
-Students would feel like they were among friends
-Student staff makes users feel more comfortable and provides campus jobs
-Users don’t feel pressured by adults/faculty
-Ideally, the space would be somewhere close-by and sustainable
-Some examples of walkable locations included:
-North Hall
-Flat Iron Building
-Makerspace interest house
+1) The space would be accessible in terms of hours and entry
+- Open walk-in access
+- Simple ID check-in
+- Hours usually available for students
+2) Students would feel like they were among friends
+- Student staff makes users feel more comfortable and provides campus jobs
+- Users don’t feel pressured by adults/faculty
+3) Ideally, the space would be somewhere close-by and sustainable
+- Some examples of walkable locations included North Hall, Flat Iron Building, Makerspace interest house
+
+![A pencil sketch of what we wanted our 3D model to look like](assets/images/makerspace/HCDPresentation(1).png)
+
+We made our product primarily out of clay and cardboard, with some inclusions of foam core and fabric.
+
+![Cardboard and glue](assets/images/makerspace/HCDPresentation(2).png)
+
+We modeled our space after our very own HCD classroom, using it for inspiration for items we would like in our makerspace. You will see some similarities between these images and  our finished product.
+
+![HCD classroom](assets/images/makerspace/HCDPresentation(8).png)
+
+![HCD classroom](assets/images/makerspace/HCDPresentation(7).png)
 
 ## What I Contributed to the Space
 
-To simulate the feel and function of the space, my team utilized multiple mediums in our prototype. This mainly consisted of our physical 3D model, but was also supplemented by signage. Alongside helping sketch the floor plan and creating models using clay and cardboard, I took the lead on brainstorming physical elements of the space and creating the welcome poster for the room. Before we left for break, I created a list of items we would potentially want in the space and shared it with my group so they could contribute their own ideas if I left something out. During Thanksgiving break, I designed the makerspace’s primary welcome poster in Canva. I intentionally made the tone playful and warm so as to dissuade any ideas of this being a strict academic space and highlighted simple community norms so students could feel invited. I also took the lead on updating our record books and making sure we were on track to meet our desired goals.
+To simulate the feel and function of the space, my team utilized multiple mediums in our prototype. This mainly consisted of our physical 3D model, but was also supplemented by signage. Alongside helping sketch the floor plan and creating models using clay and cardboard, I took the lead on brainstorming physical elements of the space and creating the welcome poster for the room. 
+
+![Me sculpting something out of clay with my hands](assets/images/makerspace/sculpting.png)
+
+Before we left for break, I created a list of items we would potentially want in the space and shared it with my group so they could contribute their own ideas if I left something out. 
+
+![A list of stuff we want in the space, including sewing machines, whiteboards, paper cutting station, etc](assets/images/makerspace/stuffwewant.png)
+
+During Thanksgiving break, I designed the makerspace’s primary welcome poster in Canva. I intentionally made the tone playful and warm so as to dissuade any ideas of this being a strict academic space and highlighted simple community norms so students could feel invited. I also took the lead on updating our record books and making sure we were on track to meet our desired goals.
+
+![Makerspace Welcome Poster. "Treat the supplies (and your fellow artists) with respect. Use kind language and gentle hands. Ask a student worker if you are unsure how to work a tool. Being uninformed can lead to injury to yourself and/or the machine. Student workers are here to help. Keep your workspace clean. Food and drink (except water) are not allowed in the makerspace. This keeps the tools and your art in good shape. Have fun and be creative! This is a space entirely for you. The only limit is your imagination!"](assets/images/makerspace/ArtWorkshop(1).png)
+
+## Our Final Product
+
+Below are images of what our final product ended up looking like. We got to include many of the elements we prototyped, though in the end we cut a table due to space limitations. All elements individually made their way into our final design, and some were elevated.
+
+![Overhead view of the finished product. It is similar to the prototype](assets/images/makerspace/HCDPresentation(4).png)
+
+![Side view of the finished product](assets/images/makerspace/HCDPresentation(3).png)
+
+![Side view of the finished product](assets/images/makerspace/HCDPresentation(5).png)
+
+In addition to the welcome poster I created, Djena, another member of my time created pamphlets that would be handed out to newcomers to the makerspace.
+
+![Safety/Welcome pamphlet for newcomers](assets/images/makerspace/HCDPresentation(6).png)
 
 ## User Testing and Reflection
 
 I also spearheaded our user testing phase. I had my friend come in and simulate walking around our 3D model using a paper figure representing the average person. I then asked them to give their thoughts on our design. They loved the low-commitment drop-in concept, the variety of approachable crafts, and instructional cards. This phase also further exposed some of our worries we weren’t able to fully quell over the semester. There were concerns about the amount of space in the room (both for the materials and the people) and where the space would be located in relation to campus. Unfortunately, we were never able to get feedback from the facilities faculty on campus, otherwise we would have been more equipped to answer these questions.
 
-If we had more time, like another semester, to expand on this idea, our next step would be to come up with a concrete place for the makerspace to be located. If we could solve this issue, we could take it even further and run a quick makerspace trial in an existing location on campus. This way, we could observe real students interact with the physical space and our created signage and proposed flow of operations. Having this insight would give us space to iterate more and solve more complex problems. This would hopefully eventually allow us to pitch a concrete idea to campus administration.
+![User testing capture grid, using the "I like," "I don't like," "I wish," and "Questions" format](assets/images/makerspace/user_testing.jpg)
+
+If we had more time to expand on this idea, our next step would be to come up with a concrete place for the makerspace to be located. If we could solve this issue, we could take it even further and run a quick makerspace trial in an existing location on campus. This way, we could observe real students interact with the physical space and our created signage and proposed flow of operations. Having this insight would give us space to iterate more and solve more complex problems. This would hopefully eventually allow us to pitch a concrete idea to campus administration.
