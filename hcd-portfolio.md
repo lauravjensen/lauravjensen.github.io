@@ -132,6 +132,8 @@ In addition to the welcome poster I created, Djena, another member of my team cr
 
 ## User Testing and Reflection
 
+![The same 3D model as before. Cardboard tables and cubbies are visible. There are three worktables with chairs made of clay, whiteboards, a sewing station, a check in desk, and a couch. A human hand is in frame, holding a paper figure of a person. They are moving the figure around.](assets/images/makerspace/testing.jpg)
+
 I also spearheaded our user testing phase. I had a few friends come in and simulate walking around our 3D model using a paper figure representing the average person. I then asked them to give their thoughts on our design. They loved the low-commitment drop-in concept, the variety of approachable crafts, and instructional cards. This phase also further exposed some of our worries we weren’t able to fully quell over the semester. There were concerns about the amount of space in the room (both for the materials and the people) and where the space would be located in relation to campus. Unfortunately, we were never able to get feedback from the facilities faculty on campus, otherwise we would have been more equipped to answer these questions.
 
 ![User testing capture grid, using the "I like," "I don't like," "I wish," and "Questions" format](assets/images/makerspace/user_testing.jpg)
