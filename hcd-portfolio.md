@@ -30,10 +30,10 @@ My team and I spent this Fall 2026 semester designing an accessible art studio o
 - Clay, cardboard, paint
 - Google office tools
 
-![Project timeline diagram showing five sequential stages: 1. Original Idea, 2. Interviews, 3. Insights, 4. Mock up, and 5. Logistics and Location](assets/images/makerspace/HCDPresentation.png)
+![Project timeline diagram showing five sequential stages: 1. Original Idea, 2. Interviews, 3. Insights, 4. Mock up, and 5. Logistics and Location](assets/images/makerspace/HCDpresentation.png)
 *Our semester roadmap moving from initial curriculum assumptions to user research, prototyping, and campus logistics.*
 
-![The Design Diamond Graphic, starting with "Challenge" to the left of Discovery and Define segments, "Problem Definition" in the middle, followed by Develop and Deliver and ending with "Outcome"](assets/images/makerspace/Design-Diamond2.png)
+![The Design Diamond Graphic, starting with "Challenge" to the left of Discovery and Define segments, "Problem Definition" in the middle, followed by Develop and Deliver and ending with "Outcome"](assets/images/makerspace/Double-Diamond2.png)
 *A more generalized design approach*
 
 My team’s design revolves around the central theme of Arts and Culture. When we first started our project, we identified a potential problem surrounding the arts on campus: non-art majors (such as STEM students or student-athletes) have an interest in art, but don’t have the means of participating in artistic events/classes. Initially, we thought we could solve this problem with a multi-week art exploration program, with weekly themed camps covering a multitude of different art fields. This way, students could have a low-stakes method of engaging with art without the pressure that usually accompanies a formal class. But before we dove headlong into that idea, we decided to get the opinions of students and faculty on campus to see what they really thought.
@@ -85,17 +85,17 @@ Once we committed to a physical space, we started work on our prototype. This in
 3) Ideally, the space would be somewhere close-by and sustainable
 - Some examples of walkable locations included North Hall, Flat Iron Building, Makerspace interest house
 
-![A pencil sketch of what we wanted our 3D model to look like](assets/images/makerspace/HCDPresentation(1).png)
+![A pencil sketch of what we wanted our 3D model to look like](assets/images/makerspace/HCDpresentation(1).png)
 
 We made our product primarily out of clay and cardboard, with some inclusions of foam core and fabric.
 
-![Cardboard and glue](assets/images/makerspace/HCDPresentation(2).png)
+![Cardboard and glue](assets/images/makerspace/HCDpresentation(2).png)
 
 We modeled our space after our very own HCD classroom, using it for inspiration for items we would like in our makerspace. You will see some similarities between these images and  our finished product.
 
-![HCD classroom](assets/images/makerspace/HCDPresentation(8).png)
+![HCD classroom](assets/images/makerspace/HCDpresentation(8).png)
 
-![HCD classroom](assets/images/makerspace/HCDPresentation(7).png)
+![HCD classroom](assets/images/makerspace/HCDpresentation(7).png)
 
 ## What I Contributed to the Space
 
@@ -115,15 +115,15 @@ During Thanksgiving break, I designed the makerspace’s primary welcome poster 
 
 Below are images of what our final product ended up looking like. We got to include many of the elements we prototyped, though in the end we cut a table due to space limitations. All elements individually made their way into our final design, and some were elevated.
 
-![Overhead view of the finished product. It is similar to the prototype](assets/images/makerspace/HCDPresentation(4).png)
+![Overhead view of the finished product. It is similar to the prototype](assets/images/makerspace/HCDpresentation(4).png)
 
-![Side view of the finished product](assets/images/makerspace/HCDPresentation(3).png)
+![Side view of the finished product](assets/images/makerspace/HCDpresentation(3).png)
 
-![Side view of the finished product](assets/images/makerspace/HCDPresentation(5).png)
+![Side view of the finished product](assets/images/makerspace/HCDpresentation(5).png)
 
 In addition to the welcome poster I created, Djena, another member of my time created pamphlets that would be handed out to newcomers to the makerspace.
 
-![Safety/Welcome pamphlet for newcomers](assets/images/makerspace/HCDPresentation(6).png)
+![Safety/Welcome pamphlet for newcomers](assets/images/makerspace/HCDpresentation(6).png)
 
 ## User Testing and Reflection
 
