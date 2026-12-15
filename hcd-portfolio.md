@@ -12,9 +12,7 @@ permalink: /hcd-portfolio/
 
 # Center for Innovation: Designing an Accessible Campus Makerspace
 
-My team and I spent this Fall 2026 semester designing an accessible art studio on Whitman College campus in accordance with Human-Centered Design principles. Our goal was to make a space that anyone on campus, regardless of major, could access and enjoy.
-
-### My Team: 
+### The Team: 
 - Laura Jensen, Djenabou Diallo, Hana Nandawula-Bunnya, Tsogtoo Batbaatar
 
 ### My Roles:
@@ -28,18 +26,22 @@ My team and I spent this Fall 2026 semester designing an accessible art studio o
 - Clay, cardboard, paint
 - Google office tools
 
-![Project timeline diagram showing five sequential stages: 1. Original Idea, 2. Interviews, 3. Insights, 4. Mock up, and 5. Logistics and Location](assets/images/makerspace/HCDpresentation.png)
-*Our semester roadmap moving from initial curriculum assumptions to user research, prototyping, and campus logistics.*
+![Side view of a 3D cardboard and clay makerspace model with three worktables, a sewing station with four sewing machines, a paper-cutter, and a large cubby area](assets/images/makerspace/HCDpresentation-5.png)
 
-![The Design Diamond Graphic, starting with "Challenge" to the left of Discovery and Define segments, "Problem Definition" in the middle, followed by Develop and Deliver and ending with "Outcome"](assets/images/makerspace/Double-Diamond2.png)
+My team and I spent this Fall 2026 semester designing an accessible art studio on the Whitman College campus in accordance with Human-Centered Design principles. Our goal was to make a space that anyone on campus, regardless of major, could access and enjoy.
 
-*A more generalized design approach*
+![Double Diamond design process shown as two side-by-side red diamonds, with arrows moving left to right. The first diamond widens during Discover and narrows during Define. The second widens during Develop and narrows during Deliver.](assets/images/makerspace/Double_Diamond.png)
+
+*The Double Diamond. Our problem definition sits at the center, between Define and Develop.*
+> Source: Design Council
+
+## Discover (going broad)
 
 My team’s design revolves around the central theme of Arts and Culture. When we first started our project, we identified a potential problem surrounding the arts on campus: non-art majors (such as STEM students or student-athletes) have an interest in art, but don’t have the means of participating in artistic events/classes. Initially, we thought we could solve this problem with a multi-week art exploration program, with weekly themed camps covering a multitude of different art fields. This way, students could have a low-stakes method of engaging with art without the pressure that usually accompanies a formal class. But before we dove headlong into that idea, we decided to get the opinions of students and faculty on campus to see what they really thought.
 
 Our team interviewed five stakeholders across campus to understand both the student experience and institutional limits.
 
-- Faculty we interviewed: Theater Professor Daniel Schindler and Art Department Chair M. Acuff 
+- Faculty we interviewed: Theatre Professor Daniel Schindler and Art Department Chair M. Acuff 
 - Students we interviewed: Art/Theatre double major Jay Liao-Troth, Coloring Cascade President Vicky Hernandez, and student-athlete Jackson Unck
 
 I personally led interviews with Jay and Vicky to see how campus art spaces felt from both inside and outside the classrooms. While Jay noted that art majors enjoy wide creative freedom (with the ability to pursue thesis work in mediums they hadn’t formally studied), Vicky shared that non-majors often feel overwhelmed by formal courses, intimidated by perceived skill gaps, and disconnected due to poorly advertised events.
@@ -50,27 +52,29 @@ I personally led interviews with Jay and Vicky to see how campus art spaces felt
 ![A selfie taken through the Zoom camera](assets/images/makerspace/interview2.jpg)
 *A selfie taken before my interview with Vicky*
 
-Pooling all the information from these interviews together, we uncovered two major takeaways that persuaded us to move away from our initial idea. For one, scheduling and pressure discourages students from engaging. Jackson shared that student-athletes with busy schedules cannot commit to weekly sessions, and curriculum makes the hobby feel more like work. For another, interviews with faculty showed that art classes face tight budgets, class capacities, and huge waitlists. Additionally, Fouts (the art building on campus) restricts the art facilities to enrolled students with no room for recreational use.
+Our interviews took longer than expected, so we didn't synthesize them until mid-November. Until then, we were still trying to make our original idea work.
+
+## Define (narrowing)
+
+### From Program to Place
+
+By mid-November, my team and I were meeting in our HCD classroom, still trying to plan a multi-week art program. Our interviews had taken a long time, and it was only now that we started pooling our findings together. We couldn't settle on weekly themes that would please everyone, staffing, or a schedule. We barely had the ability to schedule our own meetings and our options for hosting were limited. All of these confounding variables prevented us from realizing our original idea, and the stress of trying to get everything done in time before break, when we really had to be set in our idea, was overwhelming.
+
+Instead of trying even harder to make this work, I sat down with my team and pushed for us to think differently. What did “access” mean to students? We went around talking about what each person we interviewed wanted out of art, and how they felt about it currently.
+
+We concluded two things. One, scheduling and pressure discourage students from engaging. Jackson shared that student-athletes with busy schedules cannot commit to weekly sessions, and curriculum makes the hobby feel more like work. Two, interviews with faculty showed that art classes face tight budgets, class capacities, and huge waitlists. Additionally, Fouts (the art building on campus) restricts the art facilities to enrolled students with no room for recreational use.
 
 ![Text explaining Fouts building policy: “A student must be enrolled in a course, working with faculty on an independent study basis, or employed by the department in some capacity to have access to the facilities. The facilities were designed to accommodate the number of students enrolled in courses. It is not intended or planned to provide for the quantity of space, equipment, staff, maintenance, or material support required for an open access, recreational use space.”](assets/images/makerspace/foutspolicy.png)
 
 ### Our Revised Idea
 
-We realized that a scheduled program was both unfeasible for our scope and also counterproductive to our goal. Instead of a curriculum, students need an accessible space. Narrowing our scope to purely studio art and synthesizing our research, we came up with a grounded How Might We question:
+With a new direction, we narrowed our focus to studio art and reframed our How Might We question:
 
 > *"How might we design an art outreach program connecting students, professors, and the community, in order to give students from every major an accessible way, and an accessible place, to explore art and stay engaged with it?"*
 
-## Overcoming Design Paralysis
+## Develop (going broad)
 
-After starting work on our final project in October, we spent several weeks under the assumption that we would be creating a multi-week experience for real students on campus. It wasn’t until mid-November that my team and I sat down and started synthesizing our interviews to try and come up with a solid prototype idea before our deadline. Up until this point, we had been trying to continue working with our original idea of a multi-week art exploration program. We struggled to figure out how we were going to organize weekly themes, recruit workers, and schedule sessions that would fit everyone’s schedule. Our own schedules conflicted with each other enough as is.
-
-Our planning stagnated around this period. Comparing our notes, we realized that there simply wasn’t enough time in the semester to organize something like this and our idea was outside the scope of our project. There were too many scheduling conflicts, the concept was intimidating, and we didn’t have a space (or people) to host these sessions anyway. All of these confounding variables prevented us from realizing our original idea, and the stress of trying to get everything done in time before break, when we really had to be stable, was overwhelming.
-
-Instead of trying even harder to make this work, I sat down with my team and pushed for us to think differently. What did “access” mean to students? After some brainstorming, we surmised that the best way to satisfy everyone’s creative need (while still fitting in their schedule), was to create an open, physical space that they could come to whenever it was convenient for them. We scrapped the program idea entirely and pivoted to designing a dedicated campus makerspace, which would be a free, walk-in studio staffed by paid student workers (to create jobs on campus) open to the public during fixed hours. In the end, we kept some of our original idea in the form of supplementary workshops that could be held in the space, should time and resources allow.
-
-From this experience, we learned that trying to stick to an idea you came up with without the proper background prevents progress. By letting go of our original idea, we stopped trying to fit students to art, and instead tried fitting art to students.
-
-## Prototyping our Space
+### Prototyping our Space
 
 Once we committed to a physical space, we started work on our prototype. This involved some brainstorming what a beginner-friendly studio needed so anyone could feel comfortable being in the space. We decided to structure the space around a few core principles:
 
@@ -85,7 +89,6 @@ Once we committed to a physical space, we started work on our prototype. This in
   
 3) Ideally, the space would be somewhere close-by and sustainable
 - Some examples of walkable locations included North Hall, Flat Iron Building, Makerspace interest house
-
 
 ![A pencil sketch of what we wanted our 3D model to look like](assets/images/makerspace/HCDpresentation-1.png)
 
@@ -113,24 +116,23 @@ During Thanksgiving break, I designed the makerspace’s primary welcome poster 
 
 ![Makerspace Welcome Poster. "Treat the supplies (and your fellow artists) with respect. Use kind language and gentle hands. Ask a student worker if you are unsure how to work a tool. Being uninformed can lead to injury to yourself and/or the machine. Student workers are here to help. Keep your workspace clean. Food and drink (except water) are not allowed in the makerspace. This keeps the tools and your art in good shape. Have fun and be creative! This is a space entirely for you. The only limit is your imagination!"](assets/images/makerspace/ArtWorkshop-1.png)
 
-## Our Final Product
+## Deliver (narrowing)
 
-Below are images of what our final product ended up looking like. We got to include many of the elements we prototyped, though in the end we cut a table due to space limitations. All elements individually made their way into our final design, and some were elevated.
+### Our Final Product
 
+Below are images of what our final product ended up looking like. We got to include many of the elements we prototyped, though in the end we cut a table due to space limitations. We could barely fit it in our model, so how could we expect it to be navigated in the real world? All elements individually made their way into our final design,
 
-![Overhead photo of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation-4.png)
+![Overhead photo of a 3D cardboard and clay makerspace model with three worktables and a sewing station](assets/images/makerspace/HCDpresentation-4.png)
 
-![Side view of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation-3.png)
+![Side view of a 3D cardboard and clay makerspace model with three worktables, whiteboards, and a sewing station](assets/images/makerspace/HCDpresentation-3.png)
 
-![Side view of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation-5.png)
+In addition to the welcome poster I created, Djena, another member of my team created pamphlets that would be handed out to newcomers to the makerspace.
 
-In addition to the welcome poster I created, Djena, another member of my time created pamphlets that would be handed out to newcomers to the makerspace.
-
-![Safety/Welcome pamphlet for newcomers](assets/images/makerspace/HCDpresentation-6.png)
+![Safety/Welcome pamphlet for newcomers "This is a free, open space where any Whitman student can try making things. Making and designing is hands-on, and some tools can hurt you or each other if they are used carelessly. Please read this guide before your first visit or before you begin using equipment!"](assets/images/makerspace/HCDpresentation-6.png)
 
 ## User Testing and Reflection
 
-I also spearheaded our user testing phase. I had my friend come in and simulate walking around our 3D model using a paper figure representing the average person. I then asked them to give their thoughts on our design. They loved the low-commitment drop-in concept, the variety of approachable crafts, and instructional cards. This phase also further exposed some of our worries we weren’t able to fully quell over the semester. There were concerns about the amount of space in the room (both for the materials and the people) and where the space would be located in relation to campus. Unfortunately, we were never able to get feedback from the facilities faculty on campus, otherwise we would have been more equipped to answer these questions.
+I also spearheaded our user testing phase. I had a few friends come in and simulate walking around our 3D model using a paper figure representing the average person. I then asked them to give their thoughts on our design. They loved the low-commitment drop-in concept, the variety of approachable crafts, and instructional cards. This phase also further exposed some of our worries we weren’t able to fully quell over the semester. There were concerns about the amount of space in the room (both for the materials and the people) and where the space would be located in relation to campus. Unfortunately, we were never able to get feedback from the facilities faculty on campus, otherwise we would have been more equipped to answer these questions.
 
 ![User testing capture grid, using the "I like," "I don't like," "I wish," and "Questions" format](assets/images/makerspace/user_testing.jpg)
 
