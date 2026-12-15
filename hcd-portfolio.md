@@ -107,7 +107,7 @@ To simulate the feel and function of the space, my team utilized multiple medium
 
 Before we left for break, I created a list of items we would potentially want in the space and shared it with my group so they could contribute their own ideas if I left something out. 
 
-![A list of stuff we want in the space, including sewing machines, whiteboards, paper cutting station, etc](assets/images/makerspace/stuffwewant.png)
+![A list of stuff we want in the space, including sewing machines, whiteboards, paper cutting station, etc](assets/images/makerspace/stuffwewant.jpg)
 
 During Thanksgiving break, I designed the makerspace’s primary welcome poster in Canva. I intentionally made the tone playful and warm so as to dissuade any ideas of this being a strict academic space and highlighted simple community norms so students could feel invited. I also took the lead on updating our record books and making sure we were on track to meet our desired goals.
 
