@@ -79,9 +79,11 @@ Once we committed to a physical space, we started work on our prototype. This in
 - Open walk-in access
 - Simple ID check-in
 - Hours usually available for students
+  
 2) Students would feel like they were among friends
 - Student staff makes users feel more comfortable and provides campus jobs
 - Users don’t feel pressured by adults/faculty
+  
 3) Ideally, the space would be somewhere close-by and sustainable
 - Some examples of walkable locations included North Hall, Flat Iron Building, Makerspace interest house
 
