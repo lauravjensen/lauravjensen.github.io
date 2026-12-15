@@ -6,8 +6,6 @@ permalink: /hcd-portfolio/
 
 [← Back to Home](/)
 
-# Human-Centered Design Portfolio
-
 ### Laura Jensen - HCD 101
 
 -----
