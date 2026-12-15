@@ -87,7 +87,7 @@ Once we committed to a physical space, we started work on our prototype. This in
 - Some examples of walkable locations included North Hall, Flat Iron Building, Makerspace interest house
 
 
-![A pencil sketch of what we wanted our 3D model to look like](assets/images/makerspace/HCDpresentation%281%29).png)
+![A pencil sketch of what we wanted our 3D model to look like](assets/images/makerspace/HCDpresentation%281%29.png)
 
 We made our product primarily out of clay and cardboard, with some inclusions of foam core and fabric.
 
