@@ -34,6 +34,7 @@ My team and I spent this Fall 2026 semester designing an accessible art studio o
 *Our semester roadmap moving from initial curriculum assumptions to user research, prototyping, and campus logistics.*
 
 ![The Design Diamond Graphic, starting with "Challenge" to the left of Discovery and Define segments, "Problem Definition" in the middle, followed by Develop and Deliver and ending with "Outcome"](assets/images/makerspace/Double-Diamond2.png)
+
 *A more generalized design approach*
 
 My team’s design revolves around the central theme of Arts and Culture. When we first started our project, we identified a potential problem surrounding the arts on campus: non-art majors (such as STEM students or student-athletes) have an interest in art, but don’t have the means of participating in artistic events/classes. Initially, we thought we could solve this problem with a multi-week art exploration program, with weekly themed camps covering a multitude of different art fields. This way, students could have a low-stakes method of engaging with art without the pressure that usually accompanies a formal class. But before we dove headlong into that idea, we decided to get the opinions of students and faculty on campus to see what they really thought.
