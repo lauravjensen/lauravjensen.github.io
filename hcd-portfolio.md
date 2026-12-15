@@ -87,17 +87,17 @@ Once we committed to a physical space, we started work on our prototype. This in
 - Some examples of walkable locations included North Hall, Flat Iron Building, Makerspace interest house
 
 
-![A pencil sketch of what we wanted our 3D model to look like](assets/images/makerspace/HCDpresentation%281%29.png)
+![A pencil sketch of what we wanted our 3D model to look like](assets/images/makerspace/HCDpresentation-1.png)
 
 We made our product primarily out of clay and cardboard, with some inclusions of foam core and fabric.
 
-![An overhead shot of cardboard and glue for making the models](assets/images/makerspace/HCDpresentation%282%29.png)
+![An overhead shot of cardboard and glue for making the models](assets/images/makerspace/HCDpresentation-2.png)
 
 We modeled our space after our very own HCD classroom, using it for inspiration for items we would like in our makerspace. You will see some similarities between these images and  our finished product.
 
-![A view of the HCD classroom wall, featuring a cubby with a plethora of various design supplies](assets/images/makerspace/HCDpresentation%288%29.png)
+![A view of the HCD classroom wall, featuring a cubby with a plethora of various design supplies](assets/images/makerspace/HCDpresentation-8.png)
 
-![A view of the HCD classroom desks and chairs. They are somewhat strewn about](assets/images/makerspace/HCDpresentation%287%29.png)
+![A view of the HCD classroom desks and chairs. They are somewhat strewn about](assets/images/makerspace/HCDpresentation-7.png)
 
 ## What I Contributed to the Space
 
@@ -111,22 +111,22 @@ Before we left for break, I created a list of items we would potentially want in
 
 During Thanksgiving break, I designed the makerspace’s primary welcome poster in Canva. I intentionally made the tone playful and warm so as to dissuade any ideas of this being a strict academic space and highlighted simple community norms so students could feel invited. I also took the lead on updating our record books and making sure we were on track to meet our desired goals.
 
-![Makerspace Welcome Poster. "Treat the supplies (and your fellow artists) with respect. Use kind language and gentle hands. Ask a student worker if you are unsure how to work a tool. Being uninformed can lead to injury to yourself and/or the machine. Student workers are here to help. Keep your workspace clean. Food and drink (except water) are not allowed in the makerspace. This keeps the tools and your art in good shape. Have fun and be creative! This is a space entirely for you. The only limit is your imagination!"](assets/images/makerspace/ArtWorkshop%281%29.png)
+![Makerspace Welcome Poster. "Treat the supplies (and your fellow artists) with respect. Use kind language and gentle hands. Ask a student worker if you are unsure how to work a tool. Being uninformed can lead to injury to yourself and/or the machine. Student workers are here to help. Keep your workspace clean. Food and drink (except water) are not allowed in the makerspace. This keeps the tools and your art in good shape. Have fun and be creative! This is a space entirely for you. The only limit is your imagination!"](assets/images/makerspace/ArtWorkshop-1.png)
 
 ## Our Final Product
 
 Below are images of what our final product ended up looking like. We got to include many of the elements we prototyped, though in the end we cut a table due to space limitations. All elements individually made their way into our final design, and some were elevated.
 
 
-![Overhead photo of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation%284%29.png)
+![Overhead photo of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation-4.png)
 
-![Side view of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation%283%29.png)
+![Side view of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation-3.png)
 
-![Side view of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation%285%29.png)
+![Side view of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation-5.png)
 
 In addition to the welcome poster I created, Djena, another member of my time created pamphlets that would be handed out to newcomers to the makerspace.
 
-![Safety/Welcome pamphlet for newcomers](assets/images/makerspace/HCDpresentation%286%29.png)
+![Safety/Welcome pamphlet for newcomers](assets/images/makerspace/HCDpresentation-6.png)
 
 ## User Testing and Reflection
 
