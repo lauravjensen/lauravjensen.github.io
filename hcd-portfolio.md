@@ -91,13 +91,13 @@ Once we committed to a physical space, we started work on our prototype. This in
 
 We made our product primarily out of clay and cardboard, with some inclusions of foam core and fabric.
 
-![Cardboard and glue](assets/images/makerspace/HCDpresentation(2).png)
+![An overhead shot of cardboard and glue for making the models](assets/images/makerspace/HCDpresentation(2).png)
 
 We modeled our space after our very own HCD classroom, using it for inspiration for items we would like in our makerspace. You will see some similarities between these images and  our finished product.
 
-![HCD classroom](assets/images/makerspace/HCDpresentation(8).png)
+![A view of the HCD classroom wall, featuring a cubby with a plethora of various design supplies](assets/images/makerspace/HCDpresentation(8).png)
 
-![HCD classroom](assets/images/makerspace/HCDpresentation(7).png)
+![A view of the HCD classroom desks and chairs. They are somewhat strewn about](assets/images/makerspace/HCDpresentation(7).png)
 
 ## What I Contributed to the Space
 
@@ -118,11 +118,11 @@ During Thanksgiving break, I designed the makerspace’s primary welcome poster 
 Below are images of what our final product ended up looking like. We got to include many of the elements we prototyped, though in the end we cut a table due to space limitations. All elements individually made their way into our final design, and some were elevated.
 
 
-![Overhead view of the finished product. It is similar to the prototype](assets/images/makerspace/HCDpresentation(4).png)
+![Overhead photo of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation(4).png)
 
-![Side view of the finished product](assets/images/makerspace/HCDpresentation(3).png)
+![Side view of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation(3).png)
 
-![Side view of the finished product](assets/images/makerspace/HCDpresentation(5).png)
+![Side view of a 3D cardboard and clay makerspace model with four worktables and a sewing station](assets/images/makerspace/HCDpresentation(5).png)
 
 In addition to the welcome poster I created, Djena, another member of my time created pamphlets that would be handed out to newcomers to the makerspace.
 
