@@ -52,7 +52,7 @@ Our interviews took longer than expected, so we didn't synthesize them until mid
 
 ## Define (narrowing)
 
-### From Program to Place
+### Dramatic Moment: From Program to Place
 
 By mid-November, my team and I were meeting in our HCD classroom, still trying to plan a multi-week art program. Our interviews had taken a long time, and it was only now that we started pooling our findings together. We couldn't agree on weekly themes, work out staffing, or set a schedule. We barely had the ability to schedule our own meetings and our options for hosting were limited. With break approaching and no settled idea, the stress was overwhelming.
 
@@ -116,9 +116,17 @@ During Thanksgiving break, I designed the makerspace’s primary welcome poster 
 
 ## Deliver (narrowing)
 
+### User Testing
+
+![A 3D model of the makerspace. Cardboard tables and cubbies are visible. There are four worktables with chairs made of clay, whiteboards, a sewing station, a check in desk, and a couch. A human hand is in frame, holding a paper figure of a person. They are moving the figure around.](assets/images/makerspace/testing.jpg)
+
+I also spearheaded our user testing phase. I had two friends come in, both non-art majors, and simulate walking around our 3D model using a paper figure representing the average person. I then asked them to give their thoughts on our design. They loved the low-commitment drop-in concept, the variety of approachable crafts, and instructional cards. This phase also further exposed some of our worries we weren’t able to fully quell over the semester. There were concerns about the amount of space in the room (both for the materials and the people) and where the space would be located in relation to campus. Unfortunately, we were never able to get feedback from the facilities staff on campus, otherwise we would have been more equipped to answer these questions.
+
+![User testing capture grid, using the "I like," "I don't like," "Ideas," and "Questions" format. Under "I like," subject wrote "I like the colors in the space and the locations of the large furniture." Under "I don't like," subject wrote "The table layout is clunky and not the easiest to maneuver around." Under "Ideas," subject wrote "Change orientation of tables? Leave some space between tables and check-in desk and cubbies?" Under "Questions," they asked "where would this be located?"](assets/images/makerspace/user_testing.jpg)
+
 ### Our Final Product
 
-Below are images of what our final product ended up looking like. We got to include many of the elements we prototyped, though in the end we cut a table due to space limitations. We could barely fit it in our model, so how could we expect it to be navigated in the real world? All other elements individually made their way into our final design, including the sewing station we envisioned, a large cubby area for storage, and even a couch facing some whiteboards for students to doodle on.
+After testing, we cut the fourth table to free up space. We could barely fit it in our model, so it would have made a real room difficult to navigate. Below are images of what our final product ended up looking like. We ended up not including a knitting/yarn cart for similar space considerations as the tables. The final design kept our other key elements, including the sewing station we envisioned, a large cubby area for storage, and even a couch facing some whiteboards for students to doodle on.
 
 ![Overhead photo of a 3D cardboard and clay makerspace model with three worktables and a sewing station](assets/images/makerspace/HCDpresentation-4.png)
 
@@ -126,13 +134,7 @@ In addition to the welcome poster I created, Djena, another member of my team, c
 
 ![Safety/Welcome pamphlet for newcomers "This is a free, open space where any Whitman student can try making things. Making and designing is hands-on, and some tools can hurt you or each other if they are used carelessly. Please read this guide before your first visit or before you begin using equipment!"](assets/images/makerspace/HCDpresentation-6.png)
 
-### User Testing and Reflection
-
-![The same 3D model as before. Cardboard tables and cubbies are visible. There are three worktables with chairs made of clay, whiteboards, a sewing station, a check in desk, and a couch. A human hand is in frame, holding a paper figure of a person. They are moving the figure around.](assets/images/makerspace/testing.jpg)
-
-I also spearheaded our user testing phase. I had two friends come in, both non-art majors, and simulate walking around our 3D model using a paper figure representing the average person. I then asked them to give their thoughts on our design. They loved the low-commitment drop-in concept, the variety of approachable crafts, and instructional cards. This phase also further exposed some of our worries we weren’t able to fully quell over the semester. There were concerns about the amount of space in the room (both for the materials and the people) and where the space would be located in relation to campus. Unfortunately, we were never able to get feedback from the facilities staff on campus, otherwise we would have been more equipped to answer these questions.
-
-![User testing capture grid, using the "I like," "I don't like," "Ideas," and "Questions" format. Under "I like," subject wrote "I like the colors in the space and the locations of the large furniture." Under "I don't like," subject wrote "The table layout is clunky and not the easiest to maneuver around." Under "Ideas," subject wrote "Change orientation of tables? Leave some space between tables and check-in desk and cubbies?" Under "Questions," they asked "where would this be located?"](assets/images/makerspace/user_testing.jpg)
+### Reflection
 
 If we had more time to expand on this idea, our next step would be to come up with a concrete place for the makerspace to be located. If we could solve this issue, we could take it even further and run a quick makerspace trial in an existing location on campus. This way, we could observe real students interact with the physical space and our created signage and proposed flow of operations. Having this insight would give us space to iterate more and solve more complex problems. This would hopefully eventually allow us to pitch a concrete idea to campus administration.
 
